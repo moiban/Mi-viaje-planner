@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="author" content="M.G.B.">
-  <meta name="theme-color" content="#0f766e">
-  <title>Mi Viaje Planner</title>
-  <link rel="manifest" href="./manifest.json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="M.G.B.">
+<meta name="theme-color" content="#0f766e">
+<title>Mi Viaje Planner</title>
+<link rel="manifest" href="./manifest.json">
 </head>
 <body>
-  <main style="font-family:sans-serif;max-width:640px;margin:2rem auto;padding:1rem;">
-    <h1>Mi Viaje Planner</h1>
-    <p>PWA desplegada en GitHub Pages — M.G.B.</p>
-  </main>
-  <script>
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js").catch(() => {});
-    }
-  </script>
+<main style="font-family:sans-serif;max-width:640px;margin:2rem auto;padding:1rem;">
+<h1>Mi Viaje Planner</h1>
+<p>PWA desplegada en GitHub Pages — M.G.B.</p>
+</main>
+<script>
+if ("serviceWorker" in navigator) {
+navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+</script>
 </body>
 </html>
